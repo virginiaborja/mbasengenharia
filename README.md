@@ -47,10 +47,10 @@ mbasengenharia/
 ├── css/
 │   └── styles.css        # Shared stylesheet for all pages
 └── images/
-    ├── logo.png          # MBAS Engenharia logo
-    ├── arena1-4.png      # Arena MRV photo gallery
-    ├── olegario1-4.png   # Olegário Jardins photo gallery
-    └── casa1-4.png       # Casa São Bento photo gallery
+    ├── logo.webp         # MBAS Engenharia logo
+    ├── arena1-4.webp     # Arena MRV photo gallery
+    ├── olegario1-4.webp  # Olegário Jardins photo gallery
+    └── casa1-4.webp      # Casa São Bento photo gallery
 ```
 
 ## 📬 Contact
